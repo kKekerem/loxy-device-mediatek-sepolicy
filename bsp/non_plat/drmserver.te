@@ -65,9 +65,9 @@ allow drmserver storage_file:lnk_file read;
 # Operation : Migration
 # Purpose : Allow drmserver to access some system_server opreration on M
 #           and allow drmserver access file stored in sdcard
-use_drmservice(system_server)
-allow drmserver system_server:file getattr;
-allow system_server drmserver:drmservice openDecryptSession;
+#use_drmservice(system_server)
+#allow drmserver system_server:file getattr;
+#allow system_server drmserver:drmservice openDecryptSession;
 
 # Date : WK15.35
 # Operation : Migration
